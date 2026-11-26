@@ -1,1 +1,468 @@
-Hi
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jakub Wojciechowski - PHP / Symfony Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        color-scheme: dark;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        background-color: #13161b;
+        color: #E8E8E6;
+
+        font-family: "Manrope", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+    }
+
+    a {
+        color: inherit;
+    }
+
+    /* Pierwszy ekran */
+    .main_screen {
+        position: relative;
+        height: 100vh;
+        background: radial-gradient(circle at 50% 50%, #1d2430 0%, #13161b 70%);
+    }
+
+    /* Zdjęcie 320x320 na środku: środek ekranu minus połowa rozmiaru zdjęcia */
+    .main_screen img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 320px;
+        height: 320px;
+        margin-top: -160px;
+        margin-left: -160px;
+    }
+
+    /* Tekst pod zdjęciem */
+    .main_screen h1 {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 100%;
+        margin: 180px 0 0 0;
+        text-align: center;
+        font-size: 24px;
+    }
+
+    /* Menu na dole pierwszego ekranu */
+    .main_screen nav {
+        position: absolute;
+        bottom: 30px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .main_screen ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .main_screen li {
+        display: inline-block;
+        margin: 0 15px;
+    }
+
+    /* Każda sekcja na cały ekran, zawartość na środku */
+    main section {
+        display: table;
+        width: 100%;
+        height: 100vh;
+        padding: 20px 20px;
+        text-align: center;
+    }
+
+    .section_content {
+        display: table-cell;
+        vertical-align: middle;
+    }
+
+    h2 {
+        margin-top: 0px;
+    }
+
+    main section p {
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+    }
+
+    section#skills img {
+        width: 200px;
+        height: 200px;
+    }
+
+    section#projects img {
+    width: 750px;
+    height: auto;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+
+    .back_to_top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #303844;
+    color: #E8E8E6;
+
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 24px;
+
+    transition: background-color 0.2s ease;
+}
+
+.back_to_top:hover {
+    background-color: #52657d;
+}
+
+
+    a {
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        
+    }
+
+    
+
+    
+
+
+
+    </style>
+</head>
+<body id="top">
+
+    <header class="main_screen">
+
+        <img src="img/jakub.png" alt="Jakub Wojciechowski">
+
+        <h1>Jakub Wojciechowski<br>Backend PHP/Symfony developer</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#projects">Projekty</a></li>
+                <li><a href="#about_me">O mnie</a></li>                
+                <li><a href="#skills">Umiejętności</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>       
+
+        <section id="projects">
+            <div class="section_content">
+                <h2>Projekty</h2>
+        
+                <article class="project">
+                    <h3>Online Bookstore</h3>
+                    <p>Księgarnia internetowa z katalogiem książek, wyszukiwarką i filtrami (kategoria, autor, cena, dostępność), koszykiem, zamówieniami oraz opiniami klientów. Zawiera też panel pracownika do zarządzania książkami, stanami magazynowymi i statusami zamówień.</p>
+                    <p class="project_tech">PHP, MySQL, JavaScript (jQuery AJAX), HTML5, CSS3</p>
+                    <img src="img/bookstore.png">
+                    <p><a href="https://github.com/wojciechx682/online_bookstore" target="_blank">Kod na GitHub</a></p>
+                </article>
+        
+                <article class="project">
+                    <h3>Project Management App</h3>
+                    <p>Aplikacja do zarządzania projektami z trzema rolami (administrator, kierownik projektu, członek zespołu): zespoły, projekty, zadania, komentarze, powiadomienia i wyszukiwarka. Nowe konta musi zatwierdzić administrator.</p>
+                    <p class="project_tech">PHP, MySQL, JavaScript (Fetch API), HTML5, CSS3</p>
+                    <img src="img/pmapp.png">
+                    <p><a href="https://github.com/wojciechx682/project_management" target="_blank">Kod na GitHub</a></p>
+                </article>
+        
+                <article class="project">
+                    <h3>Wordguesser</h3>
+                    <p>Gra przeglądarkowa w zgadywanie słów z podpowiedziami opartymi na literach. Baza zawiera 100 słów (po 50 polskich i angielskich, w 10 kategoriach) i ponad 5000 podpowiedzi, a gra korzysta z własnego custom API w PHP.</p>
+                    <p class="project_tech">PHP, MySQL, JavaScript, CSS3, Figma MCP</p>
+                    <img src="img/wordguesser.png">
+                    <p><a href="https://github.com/wojciechx682/wordguesser" target="_blank">Kod na GitHub</a></p>
+                </article>
+        
+                <article class="project">
+                    <h3>Movies App</h3>
+                    <p>Aplikacja do przeglądania i oceniania filmów: wyszukiwarka tytułów, szczegóły filmu, rejestracja i logowanie z rolami użytkownika i administratora oraz panel administratora do zarządzania filmami i gatunkami. Użytkownicy wystawiają oceny 1–10 z opcjonalnym komentarzem, a średnia ocen jest pokazywana jako gwiazdki.</p>
+                    <p class="project_tech">PHP, Symfony, MySQL, Bootstrap 5, Docker</p>
+                    <img src="img/movieapp.png">
+                    <p><a href="https://github.com/wojciechx682/movies_app" target="_blank">Kod na GitHub</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about_me">
+            <div class="section_content">
+                <h2>O mnie</h2>
+                <p>Jestem programistą backendowym, pracuję głównie w PHP, Symfony i MySQL. Ukończyłem studia informatyczne (inżynieria systemów informacyjnych) na Zachodniopomorskim Uniwersytecie Technologicznym w Szczecinie.</p>
+                <p>Uczę się, budując własne projekty: od <a href="#">pierwszej aplikacji w PHP i MySQL</a> po <a href="#">aplikację do oceniania filmów w Symfony</a>, uruchamianą w Dockerze. Mam też za sobą pierwszą pracę jako PHP/Symfony developer oraz praktyki backendowe w zespole pracującym w Scrumie (Java Spring, Angular).</p>
+                <p>Szukam pracy głównie jako PHP/Symfony Developer, w której będę rozwijał aplikacje webowe i uczył się od bardziej doświadczonych programistów.</p>
+            </div>
+        </section>
+
+        
+        <section id="skills">
+            <div class="section_content">
+
+                <h2>Umiejętności</h2>
+                <p class="skills_intro">
+                    Technologie i narzędzia, z których korzystam podczas tworzenia aplikacji webowych.
+                    Największe doświadczenie zdobywam, rozwijając własne projekty backendowe.
+                </p>
+
+                <div class="skills_grid">
+
+                    <!-- PHP -->
+                    <article class="skill_card">
+                        <img src="img/php.png" alt="PHP">
+
+                        <h3>PHP 8 / OOP</h3>
+
+                        <p>
+                            Tworzę aplikacje webowe w PHP z wykorzystaniem programowania obiektowego i proceduralnego.
+                            Potrafię obsługiwać formularze, walidować i sanityzować dane,
+                            korzystać z sesji oraz implementować mechanizmy uwierzytelniania
+                            i kontroli dostępu opartej na rolach.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            System zarządzania projektami z trzema rolami użytkowników,
+                            księgarnia internetowa z obsługą koszyka i zamówień
+                            oraz własne API do gry Wordguesser.
+                            <!-- <a href="https://github.com/wojciechx682/project_management" target="_blank" rel="noopener noreferrer">Project Management</a>. -->
+                        </p>
+
+                        <p class="skill_tags">
+                            OOP, PDO, Prepared Statements, Sessions, Password Hashing, Validation
+                        </p>
+                    </article>
+
+                    <!-- Symfony -->
+                    <article class="skill_card">
+                        <img src="img/symfony.png" alt="Symfony">
+
+                        <h3>Symfony 8</h3>
+
+                        <p>
+                            Tworzę aplikacje w Symfony, wykorzystując routing, kontrolery,
+                            Twig, formularze, komponent Security oraz Doctrine ORM.
+                            Pracuję z encjami, relacjami między encjami i migracjami bazy danych.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Rozwijam <a href="https://github.com/wojciechx682/movies_app" target="_blank" rel="noopener noreferrer">Movies App</a>, aplikację do przeglądania i oceniania filmów.
+                            Zaimplementowałem m.in. uwierzytelnianie, role użytkowników,
+                            zarządzanie filmami, gatunkami oraz system recenzji.                            
+                        </p>
+
+                        <p class="skill_tags">
+                            Routing, Controllers, Twig, Doctrine ORM, Migrations, Security, Forms
+                        </p>
+                    </article>
+
+                    <!-- MySQL -->
+                    <article class="skill_card">
+                        <img src="img/mysql.png" alt="MySQL">
+
+                        <h3>MySQL / Database Design</h3>
+
+                        <p>
+                            Projektuję relacyjne bazy danych, tworzę tabele, definiuję
+                            relacje między nimi i piszę zapytania SQL. Rozumiem zależności
+                            między encjami oraz wykorzystanie ORM do komunikacji z bazą danych.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Projektowałem struktury baz danych dla księgarni internetowej,
+                            aplikacji do zarządzania projektami oraz aplikacji filmowej.
+                            W <a href="https://github.com/wojciechx682/movies_app" target="_blank" rel="noopener noreferrer">Movies App</a> wykorzystuję Doctrine ORM i Doctrine Migrations.
+                        </p>
+
+                        <p class="skill_tags">
+                            SQL, MySQL, Relational Database Design, Doctrine ORM, Migrations
+                        </p>
+                    </article>
+
+                    <!-- JavaScript -->
+                    <article class="skill_card">
+                        <img src="img/js.png" alt="JavaScript">
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Tworzę interaktywne elementy interfejsu oraz komunikację
+                            asynchroniczną z backendem. Korzystam z Fetch API, AJAX,
+                            JSON i manipulacji DOM. Znam obsługę zdarzeń,
+                            walidację po stronie klienta oraz podstawy zabezpieczania
+                            interfejsu przed XSS z wykorzystaniem DOMPurify.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Asynchroniczna obsługa koszyka w księgarni internetowej,
+                            komunikacja z własnym API w Wordguesser
+                            oraz dynamiczne elementy aplikacji Project Management.
+                        </p>
+
+                        <p class="skill_tags">
+                            Fetch API, AJAX, JSON, DOM, Event Handling, DOMPurify
+                        </p>
+                    </article>
+
+                    <!-- HTML i CSS -->
+                    <article class="skill_card">
+                        <div class="skill_icons">
+                            <img src="img/html5.png" alt="HTML5">
+                            <img src="img/css3.png" alt="CSS3">
+                        </div>
+
+                        <h3>HTML5 / CSS3</h3>
+
+                        <p>
+                            Tworzę strukturę stron internetowych z wykorzystaniem
+                            semantycznych znaczników HTML. Projektuję formularze,
+                            układy stron i style CSS. Znam podstawy dostępności,
+                            responsywnego projektowania i dostosowywania interfejsu
+                            do różnych rozmiarów ekranów.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Samodzielnie przygotowałem interfejsy wszystkich swoich
+                            projektów, w tym widoki katalogów, formularzy,
+                            paneli administracyjnych.
+                        </p>
+
+                        <p class="skill_tags">
+                            Semantic HTML, Forms, CSS Layout, Media Queries, Responsive Design
+                        </p>
+                    </article>
+
+                    <!-- Bootstrap -->
+                    <article class="skill_card">
+                        <img src="img/bootstrap.png" alt="Bootstrap">
+
+                        <h3>Bootstrap 5</h3>
+
+                        <p>
+                            Wykorzystuję Bootstrap do budowania responsywnych interfejsów.
+                            Znam system siatki, klasy pomocnicze i komponenty.
+                            Potrafię dostosowywać domyślne style frameworka
+                            za pomocą własnego CSS oraz integrować Bootstrap
+                            z formularzami Symfony.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Wykorzystuję Bootstrap 5.3 w aplikacji Movies App
+                            do budowania widoków katalogu filmów, formularzy
+                            i panelu administratora.
+                        </p>
+
+                        <p class="skill_tags">
+                            Grid System, Components, Responsive Layout, Custom CSS, Symfony Forms, Symfony with Bootstrap
+                        </p>
+                    </article>
+
+                    <!-- Git i MVC -->
+                    <article class="skill_card">
+                        <img src="img/git.png" alt="Git">
+
+                        <h3>Git / MVC</h3>
+
+                        <p>
+                            Korzystam z Git i GitHub do zarządzania kodem źródłowym.
+                            Znam podstawowy workflow pracy z repozytorium,
+                            historię zmian, commity i pracę z gałęziami.
+                            Rozumiem również założenia architektury MVC
+                            i podział odpowiedzialności w aplikacjach webowych.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Rozwijam i utrzymuję kilka własnych repozytoriów GitHub.
+                            Pracowałem również z zespołowym workflow podczas
+                            pierwszego doświadczenia zawodowego.
+                        </p>
+
+                        <p class="skill_tags">
+                            Git, GitHub, Branches, Commits, Merge Requests, MVC
+                        </p>
+                    </article>
+
+                    <!-- Java i Spring -->
+                    <article class="skill_card">
+                        <div class="skill_icons">
+                            <img src="img/java.png" alt="Java">
+                            <img src="img/spring.png" alt="Spring">
+                        </div>
+
+                        <h3>Java / Spring</h3>
+
+                        <p>
+                            Posiadam podstawową znajomość języka Java i frameworka Spring.
+                            Poznałem również podstawy pracy z aplikacjami webowymi
+                            w środowisku Java.
+                        </p>
+
+                        <p class="skill_projects">
+                            <strong>W praktyce:</strong>
+                            Zdobywałem doświadczenie podczas praktyk programistycznych
+                            w zespole pracującym zgodnie z metodyką Scrum.
+                        </p>
+
+                        <p class="skill_tags">
+                            Java, Spring, Angular, Scrum
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact">
+            <div class="section_content">
+                <h2>Kontakt</h2>
+                <p><a href="https://www.linkedin.com/in/jakub-wojciechowski-5b2575306" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
+        </section>
+    </main>
+
+    <a href="#top" class="back_to_top">↑</a>
+
+</body>
+</html>
