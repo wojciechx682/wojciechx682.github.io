@@ -158,7 +158,98 @@
     
 
     
+    /* TABLETY I MNIEJSZE EKRANY */
+@media (max-width: 768px) {
 
+    /* Pierwszy ekran */
+    .main_screen {
+        min-height: 620px;
+        height: 100vh;
+    }
+
+    .main_screen img {
+        width: 260px;
+        height: 260px;
+
+        margin: 0;
+        top: 42%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        object-fit: cover;
+    }
+
+    .main_screen h1 {
+        top: 42%;
+        margin-top: 150px;
+        padding: 0 15px;
+        font-size: 22px;
+    }
+
+    /* Nawigacja */
+    .main_screen nav {
+        bottom: 20px;
+        padding: 0 15px;
+    }
+
+    .main_screen ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+    }
+
+    .main_screen li {
+        margin: 0;
+    }
+
+    /* Sekcje */
+    main section {
+        display: block;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 70px 25px;
+    }
+
+    .section_content {
+        display: block;
+    }
+
+    /* Projekty */
+    #projects .project {
+        max-width: 750px;
+        margin: 0 auto 55px;
+    }
+
+    #projects img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Umiejętności */
+    #skills .skills_grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #skills .skill_card {
+        min-width: 0;
+    }
+
+    section#skills img {
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+    }
+
+    /* Przycisk powrotu */
+    .back_to_top {
+        right: 20px;
+        bottom: 20px;
+    }
+}
 
 
     </style>
